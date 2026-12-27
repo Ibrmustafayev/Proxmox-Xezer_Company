@@ -1,0 +1,7 @@
+[OPTIONS]
+
+enable: 1
+
+[RULES]
+
+IN ACCEPT -source 10.10.10.0/24 -p tcp -dport 445 -log nolog
