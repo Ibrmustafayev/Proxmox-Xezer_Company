@@ -1,0 +1,22 @@
+# Disk images and backups are too big for Git
+*.iso
+*.img
+*.img.gz
+*.raw
+*.qcow2
+*.vmdk
+*.ova
+*.vma.zst
+*.tar.zst
+
+# Never publish secrets
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+*recovery*key*
+.env
+
+# Files made by Windows
+Thumbs.db
+desktop.ini
